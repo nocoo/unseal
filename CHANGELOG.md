@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.7 — 2026-12-19
+
+### Changed
+
+- **CI Security Maintenance**: Bump pinned `nocoo/base-ci` actions to `v2026.27` (`a8a318475855`).
+
 ## 0.3.5 — 2026-11-02
 
 First published release since 0.3.0; 0.3.1–0.3.4 only bumped the version.
