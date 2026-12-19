@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.3.8 — 2026-12-19
+
+### Changed
+
+- **Bun 1.5 Native Tooling Migration**: Migrated formatting, linting, typechecking, and unit tests to Bun 1.5 (`bun fmt`, `bun lint`, `bun check`, `bun test`) configured via `bunfig.toml`, replacing Biome, Vitest, `@vitest/coverage-v8`, TypeScript, and Husky (`@types/bun@1.5.0` added, `packageManager` set to `bun@1.5.0`, `tsconfig.test.json` updated to include `bun` types).
+- **Git Hooks**: Replaced `.husky/` with zero-dependency `.githooks/` (`pre-commit` and `pre-push`).
+- **CI Workflow**: Bumped `BUN_VERSION` to `1.5.0` and pinned `nocoo/base-ci` actions to `v2026.28` (`75d55d94f2e5`), adopting `bun-check`, `bun-lint-fmt`, and `bun-test`.
+- **Formatting & Test Imports**: Switched test suites from `vitest` to `bun:test` (replacing `MockInstance` with `Mock` in `tests/index.test.ts`) and applied `bun fmt` import spacing across `src/` and `tests/`.
+
 ## 0.3.7 — 2026-12-19
 
 ### Changed

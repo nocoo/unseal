@@ -1,6 +1,6 @@
 {
   "name": "unseal",
-  "version": "0.3.7",
+  "version": "0.3.8",
   "type": "module",
   "packageManager": "bun@1.5.0",
   "description": "Scan macOS /Applications for quarantined apps and batch-remove the quarantine attribute",
