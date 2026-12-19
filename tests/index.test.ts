@@ -1,5 +1,6 @@
+import { afterEach, beforeEach, describe, expect, it, type Mock, vi } from "bun:test";
 import { createRequire } from "node:module";
-import { afterEach, beforeEach, describe, expect, it, type MockInstance, vi } from "vitest";
+
 import type { Executor } from "../src/exec.js";
 import type { listApps } from "../src/scanner.js";
 import type { AppInfo, UnsealResult } from "../src/types.js";
@@ -43,7 +44,7 @@ function makeApp(
   };
 }
 
-function joinCalls(spy: MockInstance<(...args: unknown[]) => unknown>): string {
+function joinCalls(spy: Mock<(...args: unknown[]) => unknown>): string {
   return spy.mock.calls.map((c) => String(c[0])).join("\n");
 }
 

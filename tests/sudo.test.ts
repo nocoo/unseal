@@ -1,4 +1,5 @@
-import { describe, expect, it } from "vitest";
+import { describe, expect, it } from "bun:test";
+
 import type { Executor } from "../src/exec.js";
 import { checkSudo } from "../src/sudo.js";
 

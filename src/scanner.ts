@@ -1,5 +1,6 @@
 import { readdir } from "node:fs/promises";
 import { join } from "node:path";
+
 import type { Executor } from "./exec.js";
 import type { AppInfo } from "./types.js";
 

@@ -1,7 +1,8 @@
+import { describe, expect, it } from "bun:test";
 import { mkdir, mkdtemp, rm, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { describe, expect, it } from "vitest";
+
 import type { ExecResult, Executor } from "../src/exec.js";
 import { listApps } from "../src/scanner.js";
 import type { AppInfo } from "../src/types.js";

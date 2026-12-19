@@ -18,6 +18,7 @@
  * The `dist/` npm package contains zero debug code.
  */
 import chalk from "chalk";
+
 import type { Executor } from "./exec.js";
 import { run } from "./index.js";
 import type { AppInfo } from "./types.js";

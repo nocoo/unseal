@@ -1,6 +1,8 @@
 #!/usr/bin/env node
 import { createRequire } from "node:module";
+
 import chalk from "chalk";
+
 import type { Executor } from "./exec.js";
 import { createExecutor } from "./exec.js";
 import { selectApps } from "./prompt.js";

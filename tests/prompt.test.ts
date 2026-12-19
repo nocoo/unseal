@@ -1,5 +1,7 @@
+import { beforeEach, describe, expect, it, vi } from "bun:test";
+
 import type { checkbox } from "@inquirer/prompts";
-import { beforeEach, describe, expect, it, vi } from "vitest";
+
 import type { AppInfo } from "../src/types.js";
 
 type CheckboxConfig = Parameters<typeof checkbox<AppInfo>>[0];

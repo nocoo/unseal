@@ -2,6 +2,7 @@
   "name": "unseal",
   "version": "0.3.7",
   "type": "module",
+  "packageManager": "bun@1.5.0",
   "description": "Scan macOS /Applications for quarantined apps and batch-remove the quarantine attribute",
   "bin": {
     "unseal": "dist/index.js"
@@ -13,25 +14,22 @@
     "dev": "bun run src/index.ts",
     "debug": "bun run src/debug.ts",
     "build": "bun build src/index.ts --target=node --outdir=dist",
-    "test": "vitest run",
-    "test:coverage": "vitest run --coverage",
-    "lint": "biome check --error-on-warnings",
-    "lint:fix": "biome check --write --error-on-warnings",
-    "format": "biome format --write",
-    "typecheck": "tsc --project tsconfig.json --noEmit && tsc --project tsconfig.test.json",
-    "prepare": "husky"
+    "test": "bun test",
+    "test:coverage": "bun test --coverage --coverage-reporter=text --coverage-reporter=lcov --coverage-dir=coverage",
+    "lint": "bun lint --no-script --max-warnings=0",
+    "lint:fix": "bun lint --no-script --fix",
+    "format": "bun fmt --check --no-script",
+    "format:write": "bun fmt --no-script",
+    "typecheck": "bun check --no-script -p tsconfig.json && bun check --no-script -p tsconfig.test.json",
+    "check": "bun fmt --check --no-script && bun lint --no-script --max-warnings=0 && bun run typecheck"
   },
   "engines": {
     "node": "^22.13.0 || >=24.0.0"
   },
   "license": "MIT",
   "devDependencies": {
-    "@biomejs/biome": "2.6.11",
-    "@types/node": "26.6.12",
-    "@vitest/coverage-v8": "5.1.2",
-    "husky": "^9.1.7",
-    "typescript": "7.0.2",
-    "vitest": "5.1.2"
+    "@types/bun": "1.5.0",
+    "@types/node": "26.6.12"
   },
   "dependencies": {
     "@inquirer/prompts": "8.7.5",

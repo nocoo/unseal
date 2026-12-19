@@ -1,6 +1,9 @@
+#!/bin/sh
+set -e
+
 # L1 unit tests
 bun run test
 
 # G1 + G2: Security
-gitleaks protect --staged
+gitleaks git --staged --no-banner --redact
 osv-scanner --lockfile=bun.lock

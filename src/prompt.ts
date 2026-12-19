@@ -1,5 +1,6 @@
 import { checkbox } from "@inquirer/prompts";
 import chalk from "chalk";
+
 import type { AppInfo } from "./types.js";
 
 /**
